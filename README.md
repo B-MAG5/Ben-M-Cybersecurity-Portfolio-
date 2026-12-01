@@ -12,3 +12,9 @@ I'm building practical skills in security operations, network security, threat d
 - **SQL:** Queries and data analysis
 - **Cybersecurity:** Security operations, threat analysis, and vulnerability management
 - **Security Frameworks:** Foundational knowledge of security controls and risk management
+
+## Projects
+
+*Hands-on cybersecurity projects and investigations will be documented here as I develop my practical skills.*
+
+More coming soon.
