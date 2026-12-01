@@ -18,3 +18,7 @@ I'm building practical skills in security operations, network security, threat d
 *Hands-on cybersecurity projects and investigations will be documented here as I develop my practical skills.*
 
 More coming soon.
+
+## Certifications
+
+- Google Cybersecurity Professional Certificate — Google (Coursera)
